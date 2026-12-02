@@ -1031,3 +1031,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .burger.is-x .burger__ln i:first-child { transform: rotate(45deg); }
 .burger.is-x .burger__ln i:last-child { transform: rotate(-45deg); }
 @media (prefers-reduced-motion: reduce) { .burger__ln i, .burger em { transition: none; } }
+
+/* Otros proyectos sin link */
+div.item { cursor: default; }
+@media (max-width: 860px) { .list .item { grid-template-columns: 1fr; } }
